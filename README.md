@@ -16,6 +16,28 @@ sıra tabanlı bir mobil strateji oyunu. Boyalı 3D arenalar, yapay zekâya kar�
 <p align="center">
   <img src="ekranlar/magaza.jpg" width="230" alt="Mağaza">
   <img src="ekranlar/ayarlar.jpg" width="230" alt="Ayarlar">
+  <img src="ekranlar/profil.jpg" width="230" alt="Profil">
+</p>
+
+## Arenalar
+
+Her arenanın kendi boyalı arka planı, animasyonları ve duvar tasarımı var; yan yana konan
+duvarlar birleşip tek bir uzun duvar gibi görünüyor.
+
+<p align="center">
+  <img src="ekranlar/oyun-orman.jpg" width="160" alt="Orman">
+  <img src="ekranlar/oyun-buz.jpg" width="160" alt="Buz Adası">
+  <img src="ekranlar/oyun-volkan.jpg" width="160" alt="Volkan">
+  <img src="ekranlar/oyun-seker.jpg" width="160" alt="Şeker Diyarı">
+  <img src="ekranlar/oyun-cadi.jpg" width="160" alt="Cadı Kasabası">
+</p>
+
+## İngilizce
+
+Lobideki **TR | EN** düğmesiyle oyunun tamamı anında İngilizceye geçiyor.
+
+<p align="center">
+  <img src="ekranlar/ana-sayfa-ingilizce.jpg" width="230" alt="İngilizce ana sayfa">
 </p>
 
 ## Nasıl oynanır?
